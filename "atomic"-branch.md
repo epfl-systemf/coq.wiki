@@ -22,4 +22,5 @@ The atomic branch adds a family of reduction tactics which apply a single of red
   - [ ] get position in AST from index
   - [ ] kernel side: apply red at index 
 - [ ] locus based reduction
+- [ ] tests
 - [ ] documentation
