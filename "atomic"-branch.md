@@ -22,5 +22,8 @@ The atomic branch adds a family of reduction tactics which apply a single of red
   - [ ] get position in AST from index
   - [ ] kernel side: apply red at index 
 - [ ] locus based reduction
+- [ ] better error messages
+  - [ ] wrong reduction type
+  - [ ] wrong subargument (`atomic abc` currently says `the reference atomic was not found in the current environment`, which is misleading)
 - [ ] tests
 - [ ] documentation
